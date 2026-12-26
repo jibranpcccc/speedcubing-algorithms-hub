@@ -4,10 +4,17 @@
     <title>Speedcubing &amp; Rubiks Clock Algorithms Hub</title>
     <link>https://speedcubing-algorithms-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:47:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:29:50 GMT</lastBuildDate>
     <atom:link href="https://speedcubing-algorithms-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: TypeScript Community Discord (Discord)</title>
+      <link>https://discord.gg/typescript</link>
+      <guid isPermaLink="false">https://speedcubing-algorithms-hub.netlify.app/#speedcubing-rubiks-clock-algorithms-hub-discord-21-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:29:50 GMT</pubDate>
+      <description>Newly verified community added to Speedcubing &amp; Rubiks Clock Algorithms Hub: Active community for advanced TypeScript types, generics, compiler plugins, and framework integrations.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/typescript Architecture (Reddit)</title>
       <link>https://www.reddit.com/r/typescript/</link>
       <guid isPermaLink="false">https://speedcubing-algorithms-hub.netlify.app/#speedcubing-rubiks-clock-algorithms-hub-reddit-20-2026-12-22</guid>
@@ -173,13 +180,6 @@
       <link>https://discord.gg/linux</link>
       <guid isPermaLink="false">https://speedcubing-algorithms-hub.netlify.app/#speedcubing-algorithms-hub-discord-20261027-1-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 06:32:33 GMT</pubDate>
-      <description>Newly verified community added to Speedcubing &amp; Rubiks Clock Algorithms Hub: Real-time support server for Linux server administration, bash scripting, systemd configurations, and package management.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Linux Users Community Discord (Discord)</title>
-      <link>https://discord.gg/linux</link>
-      <guid isPermaLink="false">https://speedcubing-algorithms-hub.netlify.app/#speedcubing-algorithms-hub-discord-20261027-1-2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 06:42:14 GMT</pubDate>
       <description>Newly verified community added to Speedcubing &amp; Rubiks Clock Algorithms Hub: Real-time support server for Linux server administration, bash scripting, systemd configurations, and package management.</description>
     </item>
   </channel>
